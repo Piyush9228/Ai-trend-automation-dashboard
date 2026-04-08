@@ -1,0 +1,6 @@
+snscrape
+pandas
+transformers
+torch
+python-docx
+pywin32
