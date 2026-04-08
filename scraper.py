@@ -23,7 +23,7 @@
 import requests
 import pandas as pd
 
-API_KEY = "817a91f1e7d841a9a80958deae08ea55"
+API_KEY = "Add you Api key"
 
 def fetch_tweets(query, limit):
     url = f"https://newsapi.org/v2/everything?q={query}&pageSize={limit}&apiKey={API_KEY}"
